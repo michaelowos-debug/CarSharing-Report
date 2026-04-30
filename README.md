@@ -1,4 +1,4 @@
-![Uploading ER DIAGRAM (426).png…]()
+<img width="2560" height="1216" alt="ER DIAGRAM (426)" src="https://github.com/user-attachments/assets/fba346bc-f441-4584-b427-a298cf1389d2" />
 
 # CarSharing-Report
 A comprehensive Geoscience-to-Data-Analytics transition project analyzing 2017-2018 carsharing demand using Google Sheets for ETL and MySQL for relational database modeling and business intelligence.
